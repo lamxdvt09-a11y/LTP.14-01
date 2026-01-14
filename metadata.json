@@ -1,0 +1,7 @@
+{
+  "name": "Lâm Thịnh Phát Construction Landing Page",
+  "description": "A high-end, professional landing page for a construction and design company in Can Tho, featuring modern UI/UX with a gold and luxury theme.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
